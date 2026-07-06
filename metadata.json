@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: FAYEZ",
+  "description": "A feature-rich screen recording application featuring microphone audio capture, recording management, customizable quality settings, and a Material 3 design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

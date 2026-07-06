@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Stylized Camera Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,34 C24,34 24,34 24,38 L24,68 C24,72 24,72 28,72 L60,72 C64,72 64,72 64,68 L64,38 C64,34 64,34 60,34 Z" />
+        
+    <!-- Camera Lens/Cone -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M66,44 L78,34 L78,72 L66,62 Z" />
+        
+    <!-- Glowing Red Record Indicator on Lens -->
+    <path
+        android:fillColor="#FF3B30"
+        android:pathData="M44,53 A9,9 0 1,1 26,53 A9,9 0 1,1 44,53 Z" />
+        
+    <!-- Recording wave line / symbol -->
+    <path
+        android:fillColor="#121420"
+        android:pathData="M49,45 H57 V49 H49 Z M49,57 H57 V61 H49 Z" />
+</vector>
